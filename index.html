@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WASSCE Practice - Core Maths</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+
+    <!-- 1. Start screen -->
+    <section id="start-screen" class="screen">
+      <h1>WASSCE Practice</h1>
+      <p class="subtitle">Core Mathematics</p>
+      <p id="quiz-info" class="muted"></p>
+      <button id="start-btn" class="primary">Start quiz</button>
+    </section>
+
+    <!-- 2. Quiz screen -->
+    <section id="quiz-screen" class="screen hidden">
+      <div class="quiz-header">
+        <span id="question-number"></span>
+        <span id="timer"></span>
+      </div>
+      <div class="progress"><div id="progress-bar"></div></div>
+      <h2 id="question-text"></h2>
+      <div id="options"></div>
+      <button id="next-btn" class="primary" disabled>Next</button>
+    </section>
+
+    <!-- 3. Result screen -->
+    <section id="result-screen" class="screen hidden">
+      <h2>Your result</h2>
+      <p id="score-text" class="score"></p>
+      <div id="review"></div>
+      <button id="restart-btn" class="primary">Try again</button>
+    </section>
+
+  </main>
+
+  <!-- questions.js must load first, because script.js uses the questions list -->
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
